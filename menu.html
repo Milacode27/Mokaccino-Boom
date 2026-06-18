@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - Mokaccino Boom</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+
+    <h1>Mokaccino Boom</h1>
+
+    <nav>
+        <a href="menu.html">Menú</a>
+        <a href="carrito.html">🛒 Carrito</a>
+        <a href="domicilios.html">Domicilios</a>
+        <a href="soporte.html">Soporte</a>
+        <a href="perfil.html">Perfil</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <h2>Nuestros Productos</h2>
+
+    <p>
+        Descubre el sabor premium de Mokaccino Boom
+    </p>
+
+</section>
+
+<section class="buscador-container">
+
+    <input
+        type="text"
+        id="buscar"
+        placeholder="🔍 Buscar café o postre..."
+    >
+
+</section>
+
+<section class="productos">
+
+    <div class="card">
+        <img src="IMG/expreso.jpg" alt="Espresso">
+
+        <h3>Espresso</h3>
+
+        <p>Café intenso y aromático.</p>
+
+        <div class="precio">$4.000</div>
+
+        <button class="boton"
+        onclick="agregarCarrito('Espresso',4000)">
+            Agregar
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="IMG/Capuchino.jpg" alt="Capuchino">
+
+        <h3>Capuchino</h3>
+
+        <p>Espuma cremosa y sabor suave.</p>
+
+        <div class="precio">$6.500</div>
+
+        <button class="boton"
+        onclick="agregarCarrito('Capuchino',6500)">
+            Agregar
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="IMG/Latte.jpg" alt="Latte">
+
+        <h3>Latte</h3>
+
+        <p>Perfecta mezcla de café y leche.</p>
+
+        <div class="precio">$5.000</div>
+
+        <button class="boton"
+        onclick="agregarCarrito('Latte',5000)">
+            Agregar
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="IMG/frape.jpg" alt="Frappe">
+
+        <h3>Frappe</h3>
+
+        <p>Refrescante y delicioso.</p>
+
+        <div class="precio">$12.500</div>
+
+        <button class="boton"
+        onclick="agregarCarrito('Frappe',12500)">
+            Agregar
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="IMG/Cheesecake.jpg" alt="Cheesecake">
+
+        <h3>Cheesecake</h3>
+
+        <p>Postre premium de la casa.</p>
+
+        <div class="precio">$11.900</div>
+
+        <button class="boton"
+        onclick="agregarCarrito('Cheesecake',11900)">
+            Agregar
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="IMG/Cookies.jpg" alt="Cookies">
+
+        <h3>Cookies</h3>
+
+        <p>Galletas premium de la casa.</p>
+
+        <div class="precio">$8.000</div>
+
+        <button class="boton"
+        onclick="agregarCarrito('Cookies',8000)">
+            Agregar
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="IMG/Brownie.jpg" alt="Brownie">
+
+        <h3>Brownie con Helado</h3>
+
+        <p>Brownie caliente con helado artesanal.</p>
+
+        <div class="precio">$13.900</div>
+
+        <button class="boton"
+        onclick="agregarCarrito('Brownie con Helado',13900)">
+            Agregar
+        </button>
+    </div>
+
+</section>
+
+<div class="footer">
+    © 2026 Mokaccino Boom
+</div>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
+<script src="app.js"></script>
+</body>
+</html>

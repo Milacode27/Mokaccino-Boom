@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+
+<title>Factura</title>
+
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="contenedor">
+
+<h2>Factura Mokaccino Boom</h2>
+
+<div id="detalleFactura"></div>
+
+<h3 id="totalFactura"></h3>
+
+<a href="menu.html" class="boton">
+Volver al Menú
+</a>
+
+</div>
+
+</div>
+
+<script>
+
+let carrito =
+JSON.parse(localStorage.getItem("carrito")) || [];
+
+let detalle =
+document.getElementById("detalleFactura");
+
+let total = 0;
+
+carrito.forEach(producto=>{
+
+    detalle.innerHTML += `
+        <p>
+            ${producto.nombre}
+            - $${producto.precio.toLocaleString()}
+        </p>
+    `;
+
+    total += producto.precio;
+
+});
+
+document.getElementById("totalFactura")
+.innerHTML =
+"Total Pagado: $" + total.toLocaleString();
+
+</script>
+
+</body>
+</html>
